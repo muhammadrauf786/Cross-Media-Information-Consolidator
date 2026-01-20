@@ -1,0 +1,2 @@
+- Q3 Goal: Reduce office lease footprint.
+- Issue: Engineering team reported 15% drop in collaboration metrics.
